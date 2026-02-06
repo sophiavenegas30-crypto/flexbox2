@@ -1,0 +1,45 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.uno{
+    background-color: palevioletred;
+    height: 200px;
+}
+.dos{
+    background-color:pink;
+    height: 200px;
+}
+.tres{
+    background-color: plum;
+    height: 200px;
+}
+.cuatro{
+    background-color: purple;
+    height: 200px;
+}
+.cinco{
+    background-color: rgb(209, 139, 191);
+    height: 200px;
+}
+.seis{
+    background-color: rgb(167, 62, 150);
+    height: 200px;
+}
+.siete{
+    background-color: rgb(198, 121, 202);
+    height: 200px;
+}
+.ocho{
+    background-color: rgb(255, 0, 132);
+    height: 200px;
+}
+.nueve{
+    background-color: rgb(250, 205, 255);
+    height: 200px;
+}
+.diez{
+    background-color: rgb(207, 100, 158);
+    height: 200px;
+}
